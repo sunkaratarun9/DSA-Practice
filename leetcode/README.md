@@ -220,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/sunkaratarun9/DSA-Practice/tree/master/LeetCode/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/sunkaratarun9/DSA-Practice/tree/master/LeetCode/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sunkaratarun9/DSA-Practice/tree/master/LeetCode/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/sunkaratarun9/DSA-Practice/tree/master/LeetCode/0278-first-bad-version) |
 | [0493-reverse-pairs](https://github.com/sunkaratarun9/DSA-Practice/tree/master/LeetCode/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/sunkaratarun9/DSA-Practice/tree/master/LeetCode/0540-single-element-in-a-sorted-array) |
 | [0907-koko-eating-bananas](https://github.com/sunkaratarun9/DSA-Practice/tree/master/LeetCode/0907-koko-eating-bananas) |
@@ -289,4 +290,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1833-find-the-highest-altitude](https://github.com/sunkaratarun9/DSA-Practice/tree/master/LeetCode/1833-find-the-highest-altitude) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sunkaratarun9/DSA-Practice/tree/master/LeetCode/0278-first-bad-version) |
 <!---LeetCode Topics End-->
